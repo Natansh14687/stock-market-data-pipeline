@@ -1,0 +1,335 @@
+name,symbol,price,change,volume,market_cap,pe_ratio,market_cap_unit,market_cap_distribution,market_sentiment
+"Super Micro Computer, Inc.",SMCI,29.27,-11.37,174.26,20.123,21.31,B,large cap,Loser
+NVIDIA Corporation,NVDA,200.42,-7.77,133.847,5.414,31.88,T,large cap,Loser
+American Airlines Group Inc.,AAL,13.42,-0.67,133.483,8.565,46.07,B,medium cap,Loser
+Intel Corporation,INTC,107.04,-0.88,110.215,597.918,,B,large cap,Loser
+Nokia Oyj,NOK,13.4,-0.45,91.614,74.806,86.48,B,large cap,Loser
+"SoFi Technologies, Inc.",SOFI,15.87,-0.6,82.952,20.126,37.02,B,large cap,Loser
+Fermi Inc.,FRMI,6.89,1.27,54.182,3.876,,B,small cap,Gainer
+Lloyds Banking Group plc,LYG,5.16,-0.18,51.255,97.826,12.88,B,large cap,Loser
+"Micron Technology, Inc.",MU,894.56,-41.33,50.297,825.242,44.03,B,large cap,Loser
+"Marvell Technology, Inc.",MRVL,252.42,-14.46,48.631,163.553,92.19,B,large cap,Loser
+Keel Infrastructure Corp.,KEEL,5.25,-0.17,48.2,2.554,,B,small cap,Loser
+Opendoor Technologies Inc.,OPEN,4.48,0.14,45.944,4.245,,B,small cap,Gainer
+"UiPath, Inc.",PATH,10.75,0.0,44.766,5.605,17.78,B,medium cap,No Change
+"Tesla, Inc.",TSLA,381.59,-15.09,43.888,1.567,364.16,T,large cap,Loser
+Plug Power Inc.,PLUG,2.86,-0.05,42.276,3.99,,B,small cap,Loser
+Apple Inc.,AAPL,291.73,1.18,42.248,4.439,35.22,T,large cap,Gainer
+AT&T Inc.,T,23.21,0.5,41.986,173.222,7.59,B,large cap,Gainer
+Ondas Inc.,ONDS,9.31,-0.34,40.561,4.64,22.06,B,small cap,Loser
+Nu Holdings Ltd.,NU,11.62,-0.26,39.955,62.182,18.33,B,large cap,Loser
+"Robinhood Markets, Inc.",HOOD,86.36,2.59,39.311,68.222,40.68,B,large cap,Gainer
+Grab Holdings Limited,GRAB,3.27,-0.03,39.057,14.356,84.85,B,medium cap,Loser
+Ford Motor Company,F,14.3,-0.65,37.246,52.678,,B,large cap,Loser
+IREN Limited,IREN,51.49,-2.53,37.018,18.837,99.44,B,medium cap,Loser
+T1 Energy Inc.,TE,7.73,-0.73,36.215,2.43,,B,small cap,Loser
+Archer Aviation Inc.,ACHR,5.05,-0.27,34.253,4.409,,B,small cap,Loser
+"Coupang, Inc.",CPNG,15.12,-0.79,33.708,28.039,,B,large cap,Loser
+Broadcom Inc.,AVGO,372.1,-20.06,31.411,1.978,65.27,T,large cap,Loser
+"MARA Holdings, Inc.",MARA,12.62,-0.69,31.244,5.014,,B,medium cap,Loser
+"Rigetti Computing, Inc.",RGTI,19.45,-0.25,30.854,5.611,,B,medium cap,Loser
+"Amazon.com, Inc.",AMZN,238.0,-6.19,30.687,2.85,29.2,T,large cap,Loser
+Bank of America Corporation,BAC,54.54,0.12,29.858,511.698,13.52,B,large cap,Gainer
+Ambev S.A.,ABEV,3.11,-0.01,29.687,50.3,16.3,B,large cap,Loser
+Oracle Corporation,ORCL,200.86,-4.95,29.288,541.157,36.93,B,large cap,Loser
+Redwire Corporation,RDW,14.87,-0.88,29.137,2.938,,B,small cap,Loser
+"Coeur Mining, Inc.",CDE,15.41,-0.68,28.804,18.271,13.3,B,medium cap,Loser
+"Netflix, Inc.",NFLX,82.0,0.59,28.768,370.929,26.3,B,large cap,Gainer
+Navitas Semiconductor Corporation,NVTS,20.5,-2.35,27.931,5.377,,B,medium cap,Loser
+Snap Inc.,SNAP,5.38,-0.21,27.605,9.313,,B,medium cap,Loser
+BlackBerry Limited,BB,8.82,-0.02,27.599,5.445,97.98,B,medium cap,Loser
+"Joby Aviation, Inc.",JOBY,8.86,-0.41,26.771,9.905,,B,medium cap,Loser
+Freshworks Inc.,FRSH,9.39,0.01,26.654,2.543,14.94,B,small cap,Gainer
+DraftKings Inc.,DKNG,28.79,1.2,26.632,12.408,301.22,B,medium cap,Gainer
+Alphabet Inc.,GOOGL,356.38,-7.88,26.517,4.712,27.79,T,large cap,Loser
+"Bitmine Immersion Technologies, Inc.",BMNR,15.64,-0.56,26.424,11.044,,B,medium cap,Loser
+"Aurora Innovation, Inc.",AUR,6.05,-0.11,26.363,13.964,,B,medium cap,Loser
+Webull Corporation,BULL,6.12,0.62,25.794,3.717,,B,small cap,Gainer
+TeraWulf Inc.,WULF,23.19,-2.11,25.771,10.718,,B,medium cap,Loser
+Itaú Unibanco Holding S.A.,ITUB,7.62,0.09,25.65,87.511,9.53,B,large cap,Gainer
+NuScale Power Corporation,SMR,9.29,-0.71,24.636,3.596,,B,small cap,Loser
+Hewlett Packard Enterprise Company,HPE,45.49,-2.78,24.552,44.848,45.04,B,large cap,Loser
+"SoundHound AI, Inc.",SOUN,6.75,-0.27,24.056,3.657,,B,small cap,Loser
+Carnival Corporation Ltd.,CCL,25.99,-1.74,24.041,36.055,12.43,B,large cap,Loser
+"Advanced Micro Devices, Inc.",AMD,452.5,-23.01,23.338,730.004,158.57,B,large cap,Loser
+Gerdau S.A.,GGB,4.52,-0.04,23.291,9.227,28.59,B,medium cap,Loser
+Palantir Technologies Inc.,PLTR,130.21,-1.86,23.27,328.791,148.46,B,large cap,Loser
+Banco Bradesco S.A.,BBD,3.3,-0.03,23.098,37.934,7.93,B,large cap,Loser
+"QXO, Inc.",QXO,15.06,-1.34,22.918,10.923,,B,medium cap,Loser
+Stellantis N.V.,STLA,6.57,-0.47,22.914,21.818,,B,large cap,Loser
+Microsoft Corporation,MSFT,397.36,-6.05,22.872,3.128,24.03,T,large cap,Loser
+Uranium Energy Corp.,UEC,9.42,-1.23,22.653,6.25,,B,medium cap,Loser
+NIO Inc.,NIO,5.18,-0.1,22.555,14.007,,B,medium cap,Loser
+"Rivian Automotive, Inc.",RIVN,14.76,-0.97,22.297,18.438,,B,medium cap,Loser
+Pfizer Inc.,PFE,25.6,-0.1,22.147,146.989,19.61,B,large cap,Loser
+"IonQ, Inc.",IONQ,56.63,-0.06,22.044,19.585,61.53,B,medium cap,Loser
+POET Technologies Inc.,POET,10.98,0.21,21.297,2.257,,B,small cap,Gainer
+"Chewy, Inc.",CHWY,19.98,-0.42,21.274,8.404,,B,medium cap,Loser
+Hecla Mining Company,HL,14.05,-0.46,21.01,11.523,21.1,B,medium cap,Loser
+Blue Owl Capital Inc.,OWL,9.47,-0.12,20.944,6.576,80.39,B,medium cap,Loser
+Applied Digital Corporation,APLD,38.92,-2.99,20.812,11.294,,B,medium cap,Loser
+Denison Mines Corp.,DNN,2.83,-0.12,20.666,2.869,,B,small cap,Loser
+D-Wave Quantum Inc.,QBTS,23.25,-0.27,19.915,7.15,,B,medium cap,Loser
+KeyCorp,KEY,21.98,-0.12,19.745,23.213,13.56,B,large cap,Loser
+"The Trade Desk, Inc.",TTD,19.29,-0.6,19.701,9.882,22.42,B,medium cap,Loser
+"CleanSpark, Inc.",CLSK,14.9,-1.07,19.599,3.823,,B,small cap,Loser
+Cipher Digital Inc.,CIFR,21.02,-2.02,19.402,7.968,,B,medium cap,Loser
+B2Gold Corp.,BTG,3.88,-0.12,19.373,6.222,10.72,B,medium cap,Loser
+"Lucid Group, Inc.",LCID,4.7,-0.45,19.301,2.217,,B,small cap,Loser
+Verizon Communications Inc.,VZ,46.95,1.17,19.278,199.675,11.15,B,large cap,Gainer
+Boston Scientific Corporation,BSX,48.34,-0.62,19.134,84.232,20.49,B,large cap,Loser
+QuantumScape Corporation,QS,7.0,-0.32,18.816,4.718,,B,small cap,Loser
+Transocean Ltd.,RIG,6.01,0.14,18.742,8.195,,B,medium cap,Gainer
+HP Inc.,HPQ,24.69,0.05,18.665,19.27,9.21,B,medium cap,Gainer
+"Fluence Energy, Inc.",FLNC,21.62,-1.84,18.19,2.515,,B,small cap,Loser
+"Pinterest, Inc.",PINS,21.77,-0.15,17.689,10.537,44.24,B,medium cap,Loser
+"Eos Energy Enterprises, Inc.",EOSE,6.07,-0.19,17.631,2.414,,B,small cap,Loser
+Walmart Inc.,WMT,120.59,1.71,17.604,1.043,41.85,T,large cap,Gainer
+The Coca-Cola Company,KO,83.59,2.25,17.446,350.867,25.58,B,large cap,Gainer
+"Uber Technologies, Inc.",UBER,68.61,-1.77,17.309,151.856,17.4,B,large cap,Loser
+Comcast Corporation,CMCSA,23.97,0.12,17.271,88.877,4.65,B,large cap,Gainer
+United Microelectronics Corporation,UMC,18.9,-0.98,17.231,44.098,32.05,B,large cap,Loser
+"ServiceNow, Inc.",NOW,106.06,-0.91,17.17,106.534,63.68,B,large cap,Loser
+Alphabet Inc.,GOOG,353.32,-8.97,16.915,4.663,27.79,T,large cap,Loser
+Petróleo Brasileiro S.A. - Petrobras,PBR,18.11,0.29,16.785,127.792,4.93,B,large cap,Gainer
+Devon Energy Corporation,DVN,46.6,2.53,16.764,55.874,12.21,B,large cap,Gainer
+"CoreWeave, Inc.",CRWV,95.61,-2.84,16.262,55.255,,B,large cap,Loser
+AGNC Investment Corp.,AGNC,10.18,-0.13,16.091,11.766,8.55,B,medium cap,Loser
+STMicroelectronics N.V.,STM,70.74,-2.58,16.001,57.709,442.58,B,large cap,Loser
+Baytex Energy Corp.,BTE,4.75,0.04,15.979,3.754,,B,small cap,Gainer
+"Applied Optoelectronics, Inc.",AAOI,175.13,12.25,15.869,13.261,,B,medium cap,Gainer
+Novo Nordisk A/S,NVO,42.81,0.62,15.717,199.742,9.83,B,large cap,Gainer
+"Riot Platforms, Inc.",RIOT,24.08,-1.22,15.587,8.951,,B,medium cap,Loser
+Vale S.A.,VALE,14.93,-0.21,15.504,69.703,21.51,B,large cap,Loser
+QUALCOMM Incorporated,QCOM,191.2,-14.22,15.437,213.446,22.44,B,large cap,Loser
+Bloom Energy Corporation,BE,234.23,-25.38,15.362,80.301,10899.28,B,large cap,Loser
+"AST SpaceMobile, Inc.",ASTS,87.32,-1.39,15.262,26.762,,B,large cap,Loser
+"Hims & Hers Health, Inc.",HIMS,27.78,-1.2,15.153,5.333,,B,medium cap,Loser
+Keurig Dr Pepper Inc.,KDP,31.7,0.22,14.983,39.034,23.35,B,large cap,Gainer
+Norwegian Cruise Line Holdings Ltd.,NCLH,17.92,-1.11,14.942,7.36,15.82,B,medium cap,Loser
+"Mister Car Wash, Inc.",MCW,7.1,0.0,14.715,2.335,21.51,B,small cap,No Change
+Barrick Mining Corporation,B,37.19,-1.96,14.695,68.595,10.82,B,large cap,Loser
+Nebius Group N.V.,NBIS,211.69,-8.43,14.627,48.738,76.11,B,large cap,Loser
+"Cisco Systems, Inc.",CSCO,118.8,-1.56,14.282,451.67,40.12,B,large cap,Loser
+Huntington Bancshares Incorporated,HBAN,16.84,0.02,14.124,32.069,13.12,B,large cap,Gainer
+The Campbell's Company,CPB,22.88,0.75,13.879,5.963,10.85,B,medium cap,Gainer
+Strategy Inc,MSTR,115.35,-1.67,13.616,58.217,,B,large cap,Loser
+"Chipotle Mexican Grill, Inc.",CMG,30.42,0.54,13.431,42.279,27.38,B,large cap,Gainer
+"USA Rare Earth, Inc.",USAR,20.33,-0.57,13.166,5.034,,B,medium cap,Loser
+"Conagra Brands, Inc.",CAG,13.34,0.2,13.125,6.583,,B,medium cap,Gainer
+Haleon plc,HLN,9.08,-0.04,12.88,41.103,18.14,B,large cap,Loser
+Credo Technology Group Holding Ltd,CRDO,237.68,3.36,12.858,38.161,93.35,B,large cap,Gainer
+Equinox Gold Corp.,EQX,9.73,-0.73,12.805,9.801,30.6,B,medium cap,Loser
+"Alignment Healthcare, Inc.",ALHC,20.56,1.36,12.746,3.444,198.62,B,small cap,Gainer
+Quantum Computing Inc.,QUBT,9.53,0.02,12.661,2.156,,B,small cap,Gainer
+"NIKE, Inc.",NKE,43.96,-0.69,12.554,65.1,29.44,B,large cap,Loser
+Petróleo Brasileiro S.A. - Petrobras,PBR-A,16.09,0.19,12.093,114.774,4.93,B,large cap,Gainer
+HDFC Bank Limited,HDB,23.2,-0.09,12.051,126.403,14.98,B,large cap,Loser
+Cleveland-Cliffs Inc.,CLF,12.41,-0.31,12.033,5.898,,B,medium cap,Loser
+Sprott Physical Silver Trust,PSLV,20.05,-0.54,12.016,15.564,,B,medium cap,Loser
+Taiwan Semiconductor Manufacturing Company Limited,TSM,408.75,-19.17,11.999,2.083,31.32,T,large cap,Loser
+Rocket Lab Corporation,RKLB,105.05,-3.18,11.934,77.891,,B,large cap,Loser
+"Rocket Companies, Inc.",RKT,12.54,-0.64,11.888,38.565,519.22,B,large cap,Loser
+Citigroup Inc.,C,133.38,-1.35,11.839,314.122,16.75,B,large cap,Loser
+"Albertsons Companies, Inc.",ACI,15.28,-0.38,11.83,8.432,39.27,B,medium cap,Loser
+Amphenol Corporation,APH,149.22,-4.85,11.711,151.38,44.32,B,large cap,Loser
+Freeport-McMoRan Inc.,FCX,62.08,-2.17,11.691,87.504,33.99,B,large cap,Loser
+"Figma, Inc.",FIG,19.79,-0.7,11.642,11.931,,B,medium cap,Loser
+"Meta Platforms, Inc.",META,570.98,-13.61,11.621,1.536,21.27,T,large cap,Loser
+Tencent Music Entertainment Group,TME,9.21,0.14,11.457,15.079,10.81,B,medium cap,Gainer
+Exxon Mobil Corporation,XOM,150.62,1.71,11.445,647.772,25.07,B,large cap,Gainer
+"PayPal Holdings, Inc.",PYPL,40.7,-0.76,11.267,39.143,7.77,B,large cap,Loser
+"Copart, Inc.",CPRT,31.36,0.05,11.251,31.828,19.45,B,large cap,Gainer
+Lam Research Corporation,LRCX,321.8,-5.36,11.213,365.279,61.79,B,large cap,Loser
+First Majestic Silver Corp.,AG,15.71,-0.83,11.184,7.757,28.08,B,medium cap,Loser
+Kinross Gold Corporation,KGC,23.66,-1.61,11.165,34.175,10.73,B,large cap,Loser
+Dow Inc.,DOW,34.24,1.02,11.152,26.141,,B,large cap,Gainer
+ON Semiconductor Corporation,ON,110.17,-6.83,11.03,42.85,82.78,B,large cap,Loser
+"Core Scientific, Inc.",CORZ,25.69,-1.32,10.997,7.369,,B,medium cap,Loser
+U.S. Bancorp,USB,56.81,0.79,10.964,84.6,11.74,B,large cap,Gainer
+Kenvue Inc.,KVUE,18.05,0.13,10.905,33.255,21.33,B,large cap,Gainer
+"ASE Technology Holding Co., Ltd.",ASX,34.3,-0.78,10.837,69.526,55.07,B,large cap,Loser
+Bitdeer Technologies Group,BTDR,16.1,-1.31,10.648,3.231,,B,small cap,Loser
+Tractor Supply Company,TSCO,30.77,0.81,10.456,16.62,14.74,B,medium cap,Gainer
+"Venture Global, Inc.",VG,13.29,0.82,10.453,34.856,13.85,B,large cap,Gainer
+"Warner Bros. Discovery, Inc.",WBD,26.23,-0.33,10.411,68.746,,B,large cap,Loser
+SLB N.V.,SLB,55.51,-0.34,10.327,85.637,24.64,B,large cap,Loser
+"Infleqtion, Inc.",INFQ,13.58,-0.13,10.303,2.439,,B,small cap,Loser
+Companhia de Saneamento Básico do Estado de São Paulo - SABESP,SBS,5.36,-0.06,10.138,20.549,11.27,B,large cap,Loser
+Alibaba Group Holding Limited,BABA,115.38,-4.32,10.096,322.6,18.43,B,large cap,Loser
+Sirius XM Holdings Inc.,SIRI,27.59,-0.02,10.057,9.106,11.74,B,medium cap,Loser
+"Banco Santander, S.A.",SAN,11.92,-0.35,10.027,178.276,12.53,B,large cap,Loser
+Baxter International Inc.,BAX,20.31,0.28,9.851,9.694,,B,medium cap,Gainer
+Sandisk Corporation,SNDK,1643.23,-3.31,9.839,206.224,55.43,B,large cap,Loser
+Wells Fargo & Company,WFC,81.97,-0.03,9.808,231.993,12.66,B,large cap,Loser
+The Mosaic Company,MOS,19.82,-1.46,9.771,6.948,150.11,B,medium cap,Loser
+Planet Labs PBC,PL,30.72,-0.45,9.686,15.204,,B,medium cap,Loser
+PG&E Corporation,PCG,16.72,0.14,9.675,35.918,12.86,B,large cap,Gainer
+Corning Incorporated,GLW,168.17,-5.77,9.644,155.509,83.7,B,large cap,Loser
+The Kraft Heinz Company,KHC,24.05,0.62,9.626,27.901,,B,large cap,Gainer
+The Charles Schwab Corporation,SCHW,89.27,0.5,9.59,156.714,17.65,B,large cap,Gainer
+Abbott Laboratories,ABT,89.17,-2.08,9.428,153.941,25.56,B,large cap,Loser
+"Salesforce, Inc.",CRM,170.92,-4.43,9.342,139.983,20.36,B,large cap,Loser
+Valley National Bancorp,VLY,14.16,0.05,9.338,7.403,12.71,B,medium cap,Gainer
+Infosys Limited,INFY,11.76,-0.22,9.309,51.68,15.47,B,large cap,Loser
+"AXT, Inc.",AXTI,85.29,6.93,9.306,6.844,,B,medium cap,Gainer
+"Lyft, Inc.",LYFT,13.39,-0.48,9.298,5.069,1.97,B,medium cap,Loser
+"ImmunityBio, Inc.",IBRX,6.98,-0.27,9.232,8.431,,B,medium cap,Loser
+"Host Hotels & Resorts, Inc.",HST,23.95,-0.52,9.025,15.273,16.67,B,medium cap,Loser
+Sunrun Inc.,RUN,11.9,-0.7,9.012,3.266,5.95,B,small cap,Loser
+"Applied Materials, Inc.",AMAT,497.01,-2.2,8.998,338.752,46.95,B,large cap,Loser
+Telefonaktiebolaget LM Ericsson (publ),ERIC,11.6,-0.26,8.95,43.172,14.78,B,large cap,Loser
+Unity Software Inc.,U,26.66,-1.78,8.904,11.45,,B,medium cap,Loser
+"Vishay Intertechnology, Inc.",VSH,54.65,-3.93,8.82,5.466,5386.57,B,medium cap,Loser
+General Motors Company,GM,79.4,-4.36,8.807,68.653,32.8,B,large cap,Loser
+"Tango Therapeutics, Inc.",TNGX,28.68,-2.88,8.734,3.049,,B,small cap,Loser
+Regions Financial Corporation,RF,28.58,-0.02,8.658,23.494,11.86,B,large cap,Loser
+"General Mills, Inc.",GIS,33.82,0.1,8.545,17.942,8.28,B,medium cap,Gainer
+Roblox Corporation,RBLX,41.5,-1.5,8.385,32.785,,B,large cap,Loser
+Viatris Inc.,VTRS,15.77,-0.43,8.335,19.32,,B,medium cap,Loser
+Newmont Corporation,NEM,92.77,-5.77,8.31,114.644,12.81,B,large cap,Loser
+"Merck & Co., Inc.",MRK,119.09,-0.51,8.307,279.09,33.45,B,large cap,Loser
+Hudbay Minerals Inc.,HBM,24.68,-0.91,8.272,9.803,15.36,B,medium cap,Loser
+Dell Technologies Inc.,DELL,369.83,-11.95,8.238,157.8,30.52,B,large cap,Loser
+Energy Transfer LP,ET,19.04,-0.02,8.227,69.374,15.92,B,large cap,Loser
+"Corebridge Financial, Inc.",CRBG,27.18,-0.41,8.15,12.569,58.35,B,medium cap,Loser
+Verra Mobility Corporation,VRRM,4.68,0.07,8.137,2.017,5.61,B,small cap,Gainer
+Galaxy Digital,GLXY,30.15,-2.53,7.978,5.318,,B,medium cap,Loser
+The AES Corporation,AES,14.63,-0.03,7.905,10.505,7.64,B,medium cap,Loser
+ICICI Bank Limited,IBN,26.77,0.48,7.89,92.047,17.05,B,large cap,Gainer
+Bristol-Myers Squibb Company,BMY,55.6,-0.88,7.84,119.543,15.81,B,large cap,Loser
+Summit Therapeutics Inc.,SMMT,13.05,-1.24,7.821,13.886,,B,medium cap,Loser
+Truist Financial Corporation,TFC,49.76,0.33,7.767,59.802,12.23,B,large cap,Gainer
+EchoStar Corporation,SATS,115.24,-1.53,7.761,41.096,,B,large cap,Loser
+"SailPoint, Inc.",SAIL,14.71,-0.95,7.729,8.497,,B,medium cap,Loser
+Medline Inc.,MDLN,36.54,0.53,7.718,30.653,31.54,B,large cap,Gainer
+CNH Industrial N.V.,CNH,10.18,-0.56,7.706,12.97,34.68,B,medium cap,Loser
+Occidental Petroleum Corporation,OXY,57.1,0.81,7.705,58.554,76.45,B,large cap,Gainer
+Healthcare Realty Trust Incorporated,HR,20.46,0.08,7.673,7.093,,B,medium cap,Gainer
+"NextEra Energy, Inc.",NEE,85.12,0.29,7.67,184.096,21.54,B,large cap,Gainer
+XP Inc.,XP,14.94,-0.7,7.652,8.613,8.17,B,medium cap,Loser
+"Intuitive Machines, Inc.",LUNR,26.54,-0.93,7.637,5.402,,B,medium cap,Loser
+The Kroger Co.,KR,64.46,1.47,7.6,42.345,40.9,B,large cap,Gainer
+"Lumen Technologies, Inc.",LUMN,8.26,-0.21,7.577,8.727,,B,medium cap,Loser
+"Himax Technologies, Inc.",HIMX,16.23,-2.04,7.504,3.265,99.76,B,small cap,Loser
+"PepsiCo, Inc.",PEP,144.32,1.54,7.5,204.045,22.41,B,large cap,Gainer
+Energy Fuels Inc.,UUUU,13.69,-0.68,7.475,4.193,,B,small cap,Loser
+"Celsius Holdings, Inc.",CELH,28.37,0.18,7.454,7.319,64.07,B,medium cap,Gainer
+CSX Corporation,CSX,46.41,-0.87,7.438,85.363,29.0,B,large cap,Loser
+Circle Internet Group,CRCL,78.93,-2.17,7.433,27.746,,B,large cap,Loser
+Permian Resources Corporation,PR,19.73,0.53,7.431,17.491,22.32,B,medium cap,Gainer
+CVS Health Corporation,CVS,98.02,0.96,7.413,119.018,42.28,B,large cap,Gainer
+Oklo Inc.,OKLO,54.02,-2.46,7.411,10.888,,B,medium cap,Loser
+"Compass, Inc.",COMP,7.91,-0.26,7.362,5.91,342.7,B,medium cap,Loser
+The Western Union Company,WU,7.35,-0.08,7.355,2.681,5.45,B,small cap,Loser
+Texas Instruments Incorporated,TXN,282.01,-6.62,7.311,277.469,49.33,B,large cap,Loser
+Shopify Inc.,SHOP,108.2,-2.22,7.308,136.267,108.78,B,large cap,Loser
+Chevron Corporation,CVX,189.8,3.04,7.294,381.052,32.49,B,large cap,Gainer
+"Forgent Power Solutions, Inc.",FPS,53.2,-3.95,7.215,10.922,863.75,B,medium cap,Loser
+Harmony Gold Mining Company Limited,HMY,14.42,-0.6,7.214,10.891,9.61,B,medium cap,Loser
+Taylor Morrison Home Corporation,TMHC,71.6,-0.04,7.181,5.369,10.66,B,medium cap,Loser
+Fifth Third Bancorp,FITB,52.65,-0.06,7.175,44.282,18.57,B,large cap,Loser
+"Oscar Health, Inc.",OSCR,27.85,0.63,7.168,7.061,,B,medium cap,Gainer
+Full Truck Alliance Co. Ltd.,YMM,8.34,0.07,7.167,8.778,14.12,B,medium cap,Gainer
+Microchip Technology Incorporated,MCHP,87.91,-3.56,7.157,50.878,416.08,B,large cap,Loser
+VICI Properties Inc.,VICI,28.41,0.39,7.129,30.581,9.61,B,large cap,Gainer
+Sibanye Stillwater Limited,SBSW,9.08,-0.51,7.125,8.378,,B,medium cap,Loser
+"Wolfspeed, Inc.",WOLF,43.42,-5.36,7.096,2.834,,B,small cap,Loser
+"Gilead Sciences, Inc.",GILD,121.48,-4.02,7.073,162.261,17.07,B,large cap,Loser
+Zoetis Inc.,ZTS,81.29,-0.91,7.059,33.417,13.46,B,large cap,Loser
+"Toast, Inc.",TOST,24.3,-0.7,7.053,13.526,37.55,B,medium cap,Loser
+Arm Holdings plc,ARM,307.43,-17.43,6.982,273.16,382.19,B,large cap,Loser
+Monster Beverage Corporation,MNST,91.21,1.06,6.941,84.969,43.26,B,large cap,Gainer
+Johnson & Johnson,JNJ,238.49,1.49,6.935,552.023,27.45,B,large cap,Gainer
+BP p.l.c.,BP,42.95,0.28,6.911,110.599,34.9,B,large cap,Gainer
+The Walt Disney Company,DIS,98.61,-0.72,6.881,180.736,15.87,B,large cap,Loser
+Aegon Ltd.,AEG,8.32,0.0,6.881,12.977,12.16,B,medium cap,No Change
+ADT Inc.,ADT,6.7,-0.06,6.845,5.309,9.34,B,medium cap,Loser
+Cognizant Technology Solutions Corporation,CTSH,51.81,-1.13,6.835,24.265,11.5,B,large cap,Loser
+Booking Holdings Inc.,BKNG,160.64,-3.35,6.762,121.617,21.53,B,large cap,Loser
+The Boeing Company,BA,209.0,-5.51,6.751,175.161,85.94,B,large cap,Loser
+Companhia Energética de Minas Gerais - CEMIG,CIG,2.05,-0.03,6.725,6.551,6.39,B,medium cap,Loser
+Kimco Realty Corporation,KIM,25.38,0.19,6.706,16.057,29.09,B,medium cap,Gainer
+3M Company,MMM,156.85,0.46,6.654,78.12,30.18,B,large cap,Gainer
+Starbucks Corporation,SBUX,98.76,1.35,6.647,121.378,74.34,B,large cap,Gainer
+Xcel Energy Inc.,XEL,78.1,0.23,6.642,49.854,22.44,B,large cap,Gainer
+"Peloton Interactive, Inc.",PTON,5.59,0.02,6.606,2.239,109.52,B,small cap,Gainer
+Cameco Corporation,CCJ,95.03,-7.24,6.599,41.389,95.65,B,large cap,Loser
+"Tempus AI, Inc.",TEM,49.48,0.66,6.547,8.238,,B,medium cap,Gainer
+Sony Group Corporation,SONY,20.76,-0.55,6.515,134.822,20.08,B,large cap,Loser
+"Enphase Energy, Inc.",ENPH,50.57,-2.94,6.494,7.005,52.45,B,medium cap,Loser
+"Avantor, Inc.",AVTR,9.65,-0.26,6.408,5.38,,B,medium cap,Loser
+MP Materials Corp.,MP,53.45,-0.85,6.405,10.058,,B,medium cap,Loser
+Halliburton Company,HAL,39.73,0.11,6.404,35.337,21.87,B,large cap,Gainer
+Endeavour Silver Corp.,EXK,7.42,-0.41,6.377,2.771,,B,small cap,Loser
+Elanco Animal Health Incorporated,ELAN,22.87,-1.63,6.363,10.414,,B,medium cap,Loser
+"Patterson-UTI Energy, Inc.",PTEN,12.02,0.43,6.358,4.662,,B,small cap,Gainer
+"Macy's, Inc.",M,23.16,0.98,6.347,5.275,9.12,B,medium cap,Gainer
+TMC the metals company Inc.,TMC,4.83,-0.18,6.323,2.209,,B,small cap,Loser
+CCC Intelligent Solutions Holdings Inc.,CCC,4.7,-0.05,6.307,2.694,84.97,B,small cap,Loser
+"Vistance Networks, Inc.",VISN,12.07,-0.07,6.298,2.623,18.41,B,small cap,Loser
+SLM Corporation,SLM,21.3,-1.75,6.285,4.153,6.49,B,small cap,Loser
+"Nuvalent, Inc.",NUVL,123.35,0.1,6.273,8.083,,B,medium cap,Gainer
+Carvana Co.,CVNA,67.25,-2.36,6.216,48.17,40.69,B,large cap,Loser
+"Fortinet, Inc.",FTNT,138.88,0.49,6.137,95.244,53.66,B,large cap,Gainer
+International Paper Company,IP,31.85,-2.27,6.089,16.351,,B,medium cap,Loser
+Vertiv Holdings Co,VRT,280.98,-8.54,6.061,121.252,72.76,B,large cap,Loser
+Paramount Skydance Corporation,PSKY,10.31,0.07,6.059,11.337,,B,medium cap,Gainer
+IAMGOLD Corporation,IAG,14.84,-0.6,6.049,9.606,9.01,B,medium cap,Loser
+"Altria Group, Inc.",MO,73.13,1.57,6.047,122.453,14.95,B,large cap,Gainer
+Acadia Realty Trust,AKR,21.4,-1.13,6.045,2.86,75.15,B,small cap,Loser
+Smurfit Westrock Plc,SW,38.95,-2.41,6.036,19.473,57.44,B,medium cap,Loser
+Sprott Physical Gold Trust,PHYS,30.78,-1.33,5.98,16.398,,B,medium cap,Loser
+ING Groep N.V.,ING,28.71,-0.56,5.959,87.064,8.8,B,large cap,Loser
+Western Digital Corporation,WDC,490.09,-27.63,5.924,158.423,28.35,B,large cap,Loser
+PPL Corporation,PPL,35.58,0.12,5.843,26.663,21.88,B,large cap,Gainer
+Dutch Bros Inc.,BROS,60.28,2.49,5.822,7.561,91.16,B,medium cap,Gainer
+"American Electric Power Company, Inc.",AEP,128.53,0.77,5.813,70.119,18.91,B,large cap,Gainer
+NexGen Energy Ltd.,NXE,9.27,-0.66,5.811,7.009,,B,medium cap,Loser
+"Arista Networks, Inc.",ANET,151.76,-0.4,5.805,176.901,52.29,B,large cap,Loser
+Taseko Mines Limited,TGB,6.43,-0.14,5.788,2.417,201.23,B,small cap,Loser
+Alcoa Corporation,AA,65.55,-6.86,5.788,16.926,18.49,B,medium cap,Loser
+Visa Inc.,V,322.96,-2.09,5.773,629.002,28.34,B,large cap,Loser
+Medtronic plc,MDT,80.25,-1.73,5.738,100.336,21.98,B,large cap,Loser
+"Delta Air Lines, Inc.",DAL,76.47,-4.7,5.729,48.696,11.85,B,large cap,Loser
+"PENN Entertainment, Inc.",PENN,21.45,1.13,5.717,2.164,,B,small cap,Gainer
+"Coinbase Global, Inc.",COIN,153.97,-1.53,5.708,50.397,54.31,B,large cap,Loser
+Snowflake Inc.,SNOW,239.9,0.24,5.703,57.722,,B,large cap,Gainer
+"X-Energy, Inc.",XE,18.02,-2.41,5.701,7.84,,B,medium cap,Loser
+UnitedHealth Group Incorporated,UNH,407.46,-5.54,5.653,348.092,31.17,B,large cap,Loser
+GitLab Inc.,GTLB,28.51,-1.79,5.652,4.508,,B,small cap,Loser
+Barclays PLC,BCS,23.64,-0.68,5.638,80.973,10.37,B,large cap,Loser
+Intuit Inc.,INTU,284.22,-9.56,5.597,106.176,17.97,B,large cap,Loser
+Lumentum Holdings Inc.,LITE,853.26,31.5,5.595,67.536,156.22,B,large cap,Gainer
+"O'Reilly Automotive, Inc.",ORLY,90.46,0.97,5.553,76.424,29.13,B,large cap,Gainer
+Carrier Global Corporation,CARR,67.97,-3.27,5.537,52.817,47.48,B,large cap,Loser
+Canadian Natural Resources Limited,CNQ,45.52,0.71,5.535,101.741,13.47,B,large cap,Gainer
+"Fidelity National Information Services, Inc.",FIS,38.97,-1.01,5.499,22.066,7.8,B,large cap,Loser
+Baker Hughes Company,BKR,63.02,-0.53,5.497,66.26,20.29,B,large cap,Loser
+James Hardie Industries plc,JHX,22.01,-1.22,5.38,11.946,116.02,B,medium cap,Loser
+"Palo Alto Networks, Inc.",PANW,263.22,2.7,5.379,200.041,227.08,B,large cap,Gainer
+Coherent Corp.,COHR,354.77,-1.17,5.366,70.137,148.59,B,large cap,Loser
+Gen Digital Inc.,GEN,24.62,-0.35,5.362,15.142,15.9,B,medium cap,Loser
+JPMorgan Chase & Co.,JPM,309.14,-3.56,5.343,1.015,14.98,T,large cap,Loser
+XPeng Inc.,XPEV,14.86,-0.62,5.334,14.47,,B,medium cap,Loser
+The Procter & Gamble Company,PG,149.05,0.38,5.328,331.686,21.74,B,large cap,Gainer
+TELUS Corporation,TU,11.87,-0.09,5.308,19.392,28.5,B,medium cap,Loser
+Pan American Silver Corp.,PAAS,44.17,-1.96,5.253,23.103,14.46,B,large cap,Loser
+"Astera Labs, Inc.",ALAB,330.86,-10.84,5.237,49.276,231.02,B,large cap,Loser
+Cerebras Systems Inc.,CBRS,237.33,10.52,5.193,44.144,163.87,B,large cap,Gainer
+"Mondelez International, Inc.",MDLZ,64.18,1.25,5.185,79.381,31.13,B,large cap,Gainer
+ConocoPhillips,COP,119.92,3.13,5.183,149.07,19.86,B,large cap,Gainer
+"SentinelOne, Inc.",S,14.79,-0.45,5.171,6.136,,B,medium cap,Loser
+"e.l.f. Beauty, Inc.",ELF,58.12,2.45,5.156,2.995,126.52,B,small cap,Gainer
+"Annaly Capital Management, Inc.",NLY,21.41,-0.3,5.145,15.799,7.25,B,medium cap,Loser
+"CoStar Group, Inc.",CSGP,34.23,0.3,5.11,13.888,566.54,B,medium cap,Gainer
+Realty Income Corporation,O,62.11,0.86,5.109,58.038,50.19,B,large cap,Gainer
+"Cloudflare, Inc.",NET,219.67,-16.46,5.091,74.274,,B,large cap,Loser
+"The TJX Companies, Inc.",TJX,167.66,2.79,5.087,176.057,32.06,B,large cap,Gainer
+Samsara Inc.,IOT,32.64,-0.98,5.073,17.848,337.31,B,medium cap,Loser
+JBS N.V.,JBS,12.03,0.18,5.069,13.814,7.3,B,medium cap,Gainer
+"TG Therapeutics, Inc.",TGTX,46.62,3.25,5.067,6.087,15.11,B,medium cap,Gainer
+"Kinder Morgan, Inc.",KMI,31.84,0.5,5.045,74.732,21.13,B,large cap,Gainer
+Crescent Energy Company,CRGY,11.71,0.27,5.042,4.472,,B,small cap,Gainer
+Maplebear Inc.,CART,41.21,-1.03,5.027,9.707,23.67,B,medium cap,Loser
+Berkshire Hathaway Inc.,BRK-B,483.68,-4.09,5.006,1.037,14.48,T,large cap,Loser
